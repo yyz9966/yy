@@ -2,7 +2,7 @@
 
 **Source:** revised manuscript, PDF page 49 (manuscript page 10)
 
-**Caption:** RVSD and SynSVD benchmark values from the original submission. Values identified from Feng et al. (2026) used overlapping 256 × 256 patches; protocols for the remaining historical baselines are unverified. B0 denotes our evaluation on both datasets. Best value in each column is shown in bold; the values are not directly comparable across protocols.
+**Caption:** RVSD and SynSVD benchmark values from the original submission. Some of the reported baseline values were obtained with overlapping 256 × 256 patches; protocols for the remaining historical baselines are unverified. B0 denotes our evaluation on both datasets. Best value in each column is shown in bold; the values are not directly comparable across protocols.
 
 | Method | RVSD PSNR↑ | RVSD SSIM↑ | RVSD LPIPS↓ | RVSD tLPIPS↓ | RVSD Flicker↓ | SynSVD PSNR↑ | SynSVD SSIM↑ | SynSVD LPIPS↓ | SynSVD tLPIPS↓ | SynSVD Flicker↓ |
 |---|---|---|---|---|---|---|---|---|---|---|
