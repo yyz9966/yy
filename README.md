@@ -62,6 +62,10 @@ The paper uses two datasets: RVSD and SynSVD. Dataset sources and availability,
 split manifests, expected directory layouts and verification commands are
 documented in [datasets/README.md](datasets/README.md).
 
+For quick smoke tests without downloading the complete datasets, 10
+input/reference frame pairs from each dataset are included under `examples/`.
+See [examples/README.md](examples/README.md) for the sample layout and commands.
+
 ### RVSD
 
 RVSD is a public benchmark available from

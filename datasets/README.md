@@ -7,9 +7,10 @@ This repository uses the two datasets reported in the manuscript:
 | RVSD | Chen et al. (2023) | Public benchmark | 80 train / 30 test clips; 3,558 test frames |
 | SynSVD | Assembled from SnowScape (Xue et al., 2024) and SRSVD (Xue et al., 2025) synthetic-snowfall subsets | Not separately redistributed; assemble from the original source datasets | Scene-disjoint 42 train / 14 test clips; 56 clips at 640×480 |
 
-Neither dataset is redistributed inside Git. RVSD is publicly available; SynSVD
-is not released as a standalone dataset and must be assembled from the original
-SnowScape and SRSVD sources as described below.
+The full datasets are not redistributed inside Git. A small subset of test
+frames is included under `examples/` for quick smoke testing only. RVSD is
+publicly available; SynSVD is not released as a standalone dataset and must be
+assembled from the original SnowScape and SRSVD sources as described below.
 
 ## RVSD
 
