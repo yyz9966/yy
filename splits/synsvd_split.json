@@ -1,0 +1,372 @@
+{
+  "dataset": "SynSVD",
+  "availability": "Not publicly redistributed; assembled from SnowScape and SRSVD synthetic-snowfall subsets.",
+  "source_datasets": [
+    "SnowScape (Xue et al., 2024)",
+    "SRSVD (Xue et al., 2025)"
+  ],
+  "excluded": "SRSVD real-snow subset",
+  "resolution": [
+    640,
+    480
+  ],
+  "frame_format": "jpg",
+  "layout": {
+    "train": {
+      "input": "train/blur/<clip>_Snow",
+      "target": "train/gt/<clip>_GT"
+    },
+    "test": {
+      "input": "test/blur/<clip>_Snow",
+      "target": "test/gt/<clip>_GT"
+    }
+  },
+  "train": {
+    "clip_count": 42,
+    "frame_count": 7560,
+    "clips": [
+      {
+        "clip_id": "t1",
+        "input_folder": "t1_Snow",
+        "target_folder": "t1_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t2",
+        "input_folder": "t2_Snow",
+        "target_folder": "t2_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t3",
+        "input_folder": "t3_Snow",
+        "target_folder": "t3_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t4",
+        "input_folder": "t4_Snow",
+        "target_folder": "t4_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t5",
+        "input_folder": "t5_Snow",
+        "target_folder": "t5_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t6",
+        "input_folder": "t6_Snow",
+        "target_folder": "t6_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t7",
+        "input_folder": "t7_Snow",
+        "target_folder": "t7_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t8",
+        "input_folder": "t8_Snow",
+        "target_folder": "t8_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t9",
+        "input_folder": "t9_Snow",
+        "target_folder": "t9_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t10",
+        "input_folder": "t10_Snow",
+        "target_folder": "t10_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t11",
+        "input_folder": "t11_Snow",
+        "target_folder": "t11_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t12",
+        "input_folder": "t12_Snow",
+        "target_folder": "t12_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t13",
+        "input_folder": "t13_Snow",
+        "target_folder": "t13_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t14",
+        "input_folder": "t14_Snow",
+        "target_folder": "t14_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t15",
+        "input_folder": "t15_Snow",
+        "target_folder": "t15_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t16",
+        "input_folder": "t16_Snow",
+        "target_folder": "t16_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t17",
+        "input_folder": "t17_Snow",
+        "target_folder": "t17_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t18",
+        "input_folder": "t18_Snow",
+        "target_folder": "t18_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t19",
+        "input_folder": "t19_Snow",
+        "target_folder": "t19_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t20",
+        "input_folder": "t20_Snow",
+        "target_folder": "t20_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t21",
+        "input_folder": "t21_Snow",
+        "target_folder": "t21_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t22",
+        "input_folder": "t22_Snow",
+        "target_folder": "t22_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t23",
+        "input_folder": "t23_Snow",
+        "target_folder": "t23_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t24",
+        "input_folder": "t24_Snow",
+        "target_folder": "t24_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t25",
+        "input_folder": "t25_Snow",
+        "target_folder": "t25_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t26",
+        "input_folder": "t26_Snow",
+        "target_folder": "t26_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t27",
+        "input_folder": "t27_Snow",
+        "target_folder": "t27_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t28",
+        "input_folder": "t28_Snow",
+        "target_folder": "t28_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t29",
+        "input_folder": "t29_Snow",
+        "target_folder": "t29_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t30",
+        "input_folder": "t30_Snow",
+        "target_folder": "t30_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t31",
+        "input_folder": "t31_Snow",
+        "target_folder": "t31_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t32",
+        "input_folder": "t32_Snow",
+        "target_folder": "t32_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t33",
+        "input_folder": "t33_Snow",
+        "target_folder": "t33_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t34",
+        "input_folder": "t34_Snow",
+        "target_folder": "t34_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t35",
+        "input_folder": "t35_Snow",
+        "target_folder": "t35_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t36",
+        "input_folder": "t36_Snow",
+        "target_folder": "t36_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t37",
+        "input_folder": "t37_Snow",
+        "target_folder": "t37_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t38",
+        "input_folder": "t38_Snow",
+        "target_folder": "t38_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t39",
+        "input_folder": "t39_Snow",
+        "target_folder": "t39_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t40",
+        "input_folder": "t40_Snow",
+        "target_folder": "t40_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t41",
+        "input_folder": "t41_Snow",
+        "target_folder": "t41_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t42",
+        "input_folder": "t42_Snow",
+        "target_folder": "t42_GT",
+        "frames": 180
+      }
+    ]
+  },
+  "test": {
+    "clip_count": 14,
+    "frame_count": 2280,
+    "clips": [
+      {
+        "clip_id": "t1",
+        "input_folder": "t1_Snow",
+        "target_folder": "t1_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t2",
+        "input_folder": "t2_Snow",
+        "target_folder": "t2_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t3",
+        "input_folder": "t3_Snow",
+        "target_folder": "t3_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t4",
+        "input_folder": "t4_Snow",
+        "target_folder": "t4_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t5",
+        "input_folder": "t5_Snow",
+        "target_folder": "t5_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t6",
+        "input_folder": "t6_Snow",
+        "target_folder": "t6_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t7",
+        "input_folder": "t7_Snow",
+        "target_folder": "t7_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t8",
+        "input_folder": "t8_Snow",
+        "target_folder": "t8_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t9",
+        "input_folder": "t9_Snow",
+        "target_folder": "t9_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t10",
+        "input_folder": "t10_Snow",
+        "target_folder": "t10_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t11",
+        "input_folder": "t11_Snow",
+        "target_folder": "t11_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t12",
+        "input_folder": "t12_Snow",
+        "target_folder": "t12_GT",
+        "frames": 180
+      },
+      {
+        "clip_id": "t13",
+        "input_folder": "t13_Snow",
+        "target_folder": "t13_GT",
+        "frames": 60
+      },
+      {
+        "clip_id": "t14",
+        "input_folder": "t14_Snow",
+        "target_folder": "t14_GT",
+        "frames": 60
+      }
+    ]
+  }
+}

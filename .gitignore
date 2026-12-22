@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment outputs
+experiments/
+tb_logger/
+wandb/
+outputs*/
+*.log
+
+# Datasets and model weights (keep large binaries out of git)
+datasets/*
+!datasets/README.md
+release_weights/
+weights/**/*.pth
+weights/**/*.pt
+weights/**/*.state

@@ -1,0 +1,7 @@
+panel,condition,preceding_frames,psnr_db,ssim
+A,Reset every five-frame block,0–4 within block,26.6326,0.939487
+A,Continuous propagation,Varies by frame,26.7894,0.940543
+B,2 frames,1,26.8185,0.941246
+B,5 frames,4,26.6781,0.940091
+B,20 frames,19,26.7784,0.940648
+B,Video start through target,All available,26.7873,0.940412
